@@ -4,7 +4,10 @@
 
 A thin, standalone, stdio-based MCP server that exposes exactly four tools (`cam_recall`, `cam_provenance`, `cam_decisions_search`, `cam_record_outcome`) to Grok. It provides a clean, auditable bridge to pre-mined methodology corpora (optional) while enforcing strict provenance and outcome recording.
 
-**Status:** Clean root for https://github.com/deesatzed/CAM_Grok.git — ready for first publish.
+**Status:** Clean root for https://github.com/deesatzed/CAM_Grok.git
+
+> **Important:** Getting Grok to reliably discover and use the MCP server is currently the most fragile part of the experience.  
+> Please follow the detailed, troubleshooting-focused instructions in [SETUP.md](SETUP.md) (especially the "Make Grok Discover the MCP Server" section).
 
 The server runs in two modes:
 - **Standalone** (default): Fully functional for `cam_decisions_search` + `cam_record_outcome`. `cam_recall` and `cam_provenance` honestly return `corpus_status: "absent"`.

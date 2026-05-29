@@ -1,2 +1,27 @@
+# .grok/config.toml.example
+#
+# Copy this file to .grok/config.toml and edit the values below.
+#
+# IMPORTANT:
+# - After editing, run: grok inspect --json   (to verify discovery)
+# - Then: grok mcp doctor cam_cam --json
+# - You may need to run `grok login` and trust this project in the Grok UI the first time.
+
 [mcp_servers]
-cam_cam = { command = "python", args = ["-m", "claw_codex_mcp", "--transport", "stdio"], env = { PYTHONPATH = "<ABSOLUTE_PATH_TO_YOUR_CLONE>/src", CAM_CODEX_MCP_DB_PATH = "<OPTIONAL_PATH_TO_YOUR_claw.db>", CAM_CODEX_MCP_DECISIONS_INDEX = "~/.cam_codex_mcp/codex_decisions_index.db" }, enabled = true, startup_timeout_sec = 10, tool_timeout_sec = 60 }
+cam_cam = { 
+  command = "python", 
+  args = ["-m", "claw_codex_mcp", "--transport", "stdio"], 
+  env = { 
+    # Point this to the src/ directory of your clone of CAM_Grok
+    PYTHONPATH = "<REPLACE_WITH_FULL_PATH_TO_YOUR_CLONE>/src",
+    
+    # Optional: Point at a real CAM_CAM claw.db to enable full methodology recall
+    # CAM_CODEX_MCP_DB_PATH = "<OPTIONAL_FULL_PATH_TO_claw.db>",
+    
+    # Optional: Custom location for the cross-repo decisions FTS index
+    # CAM_CODEX_MCP_DECISIONS_INDEX = "~/.cam_codex_mcp/codex_decisions_index.db"
+  }, 
+  enabled = true, 
+  startup_timeout_sec = 15, 
+  tool_timeout_sec = 120 
+}
