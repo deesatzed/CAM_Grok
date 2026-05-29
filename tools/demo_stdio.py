@@ -14,6 +14,7 @@ import os
 from pathlib import Path
 import sqlite3
 import sys
+import tempfile
 
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
@@ -21,7 +22,7 @@ from mcp.client.stdio import stdio_client
 ROOT = Path(__file__).resolve().parents[1]
 SLICE_DB = ROOT / "tests" / "fixtures" / "claw_slice.db"
 DECISIONS_ROOT = ROOT / "tests" / "fixtures" / "sample_decisions"
-DEFAULT_DEMO_DIR = Path("/private/tmp/cam_codex_mcp_demo")
+DEFAULT_DEMO_DIR = Path(tempfile.gettempdir()) / "cam_grok_demo"
 MAX_STRING = 700
 
 

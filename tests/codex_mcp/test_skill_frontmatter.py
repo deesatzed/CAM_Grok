@@ -300,7 +300,7 @@ def test_main_dir_mode_flags_invalid_skill(tmp_path: Path) -> None:
 
 def test_main_validate_all_live_codex_skills() -> None:
     """CC.5: every live .codex/skills SKILL.md with an auto_fire block validates."""
-    skills_dir = Path("/Volumes/WS4TB/WS4TBr/CAM_Codx/.codex/skills")
+    skills_dir = Path.home() / ".cam_grok_test_skills"  # test fixture location
     if not skills_dir.is_dir():
         pytest.skip("live .codex/skills not accessible from test environment")
     result = main(["--dir", str(skills_dir), "--quiet"])

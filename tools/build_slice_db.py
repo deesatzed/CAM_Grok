@@ -18,7 +18,7 @@ import sqlite3
 import sys
 from pathlib import Path
 
-DEFAULT_SOURCE = Path("/Volumes/WS4TB/WS4TBr/CAM_Codx/CAM_CAM/data/claw.db")
+DEFAULT_SOURCE = Path.home() / ".cam_grok" / "corpus" / "claw.db"  # user should override with --source
 DEFAULT_DEST = Path(__file__).parent.parent / "tests" / "fixtures" / "claw_slice.db"
 
 

@@ -31,7 +31,7 @@ Legacy documents and scripts may still say "Codex-CAM" where they describe histo
 This repo does not start a browser app. The runnable surface is an MCP stdio server consumed by Grok or by an MCP SDK client.
 
 ```bash
-cd /Volumes/WS4TB/CAM_grok_build/CAM_Codx/codex-cam-methodology-impl
+cd /path/to/your/CAM_Grok/clone
 python -m claw_codex_mcp --version
 python -m claw_codex_mcp --transport stdio
 ```
@@ -49,7 +49,7 @@ python tools/grok_controller_smoke.py --skip-headless
 Run the local standalone demo:
 
 ```bash
-cd /Volumes/WS4TB/CAM_grok_build/CAM_Codx/codex-cam-methodology-impl
+cd /path/to/your/CAM_Grok/clone
 python tools/product_smoke.py
 ```
 
@@ -70,18 +70,18 @@ What is proven:
 Why it matters: MCP tells a client which tools exist; MCP-Cortex-style profiles tell a client what those tools are expected to do, which effects they have, what data leaves the process, and whether a call should be treated as local metadata or external network access. The current showpiece is inspectable metadata, not a full enforcement engine. The next layer is a client or server-side policy gate that reads those profiles and decides whether to allow, warn, deny, or require confirmation before tool calls.
 
 ```bash
-cd /Volumes/WS4TB/CAM_grok_build/CAM_Codx/codex-cam-methodology-impl
+cd /path/to/your/CAM_Grok/clone
 python tools/demo_stdio.py --mode standalone
 ```
 
 Run the connected demo against the real slice fixture:
 
 ```bash
-cd /Volumes/WS4TB/CAM_grok_build/CAM_Codx/codex-cam-methodology-impl
+cd /path/to/your/CAM_Grok/clone
 python tools/demo_stdio.py --mode connected
 ```
 
-Both demos launch `python -m claw_codex_mcp --transport stdio` as a subprocess through the official MCP SDK client, list the four tools, call each tool at least once, and print the resulting JSON. Demo SQLite files are written under `/private/tmp/cam_codex_mcp_demo/` by default; pass `--demo-dir <path>` to keep them somewhere else.
+Both demos launch `python -m claw_codex_mcp --transport stdio` as a subprocess through the official MCP SDK client, list the four tools, call each tool at least once, and print the resulting JSON. Demo SQLite files are written under a temp directory by default; pass `--demo-dir <path>` to keep them somewhere else.
 
 Run the validation suite:
 
@@ -165,7 +165,7 @@ The 4-tool ceiling is enforced by CI in both modes. **No mode silently synthesiz
 This is its **own git repository** on branch `feature/initial-impl`, under the `CAM_Codx` workspace beside `CAM_CAM/`. CAM_CAM stays in its own repo and is **not modified** by this methodology.
 
 ```
-/Volumes/WS4TB/CAM_grok_build/CAM_Codx/
+/path/to/your/CAM_Grok/clone/
 ├── codex-cam-methodology-impl/         ← THIS REPO
 │   ├── .git/
 │   ├── .gitignore
@@ -200,7 +200,7 @@ Three commands a reader can run today to ground themselves in the live state.
 **1. Verify the corpus is still in the expected state.** If these numbers have changed, the design framing in PRD.md must be revisited.
 
 ```bash
-sqlite3 /Volumes/WS4TB/CAM_grok_build/CAM_Codx/CAM_CAM/instances/typescript/claw.db \
+sqlite3 /path/to/your/CAM_Grok/clone/CAM_CAM/instances/typescript/claw.db \
   "SELECT lifecycle_state, COUNT(*) FROM methodologies GROUP BY lifecycle_state;"
 ```
 
@@ -219,7 +219,7 @@ grok inspect --json
 **3. Read the doctrine.** The root file is the active Grok controller doctrine; `.codex/AGENTS.md` is legacy compatibility material.
 
 ```bash
-cat /Volumes/WS4TB/CAM_grok_build/CAM_Codx/codex-cam-methodology-impl/AGENTS.md
+cat /path/to/your/CAM_Grok/clone/codex-cam-methodology-impl/AGENTS.md
 ```
 
 ---

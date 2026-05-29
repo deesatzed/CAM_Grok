@@ -137,7 +137,7 @@
         },
         {
           "condition": "always",
-          "disabled_in_repos": ["/Volumes/WS4TB/ClinAIForensics"]
+          "disabled_in_repos": ["/path/to/example/repo"]
         },
         {
           "condition": "manual"

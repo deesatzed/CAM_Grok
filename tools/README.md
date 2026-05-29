@@ -64,7 +64,7 @@ Importing the module raises `RuntimeError` at import time if `baselines/manifest
 **How to run.**
 
     python tools/validate_skill_frontmatter.py path/to/SKILL.md
-    python tools/validate_skill_frontmatter.py --dir /Volumes/WS4TB/WS4TBr/CAM_Codx/.codex/skills
+    python tools/validate_skill_frontmatter.py --dir /path/to/your/skills
     python tools/validate_skill_frontmatter.py --quiet path/to/SKILL.md   # exit code only
     python tools/validate_skill_frontmatter.py --verbose --dir /path      # print every file
 

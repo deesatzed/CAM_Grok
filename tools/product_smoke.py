@@ -15,6 +15,7 @@ from pathlib import Path
 import sqlite3
 import subprocess
 import sys
+import tempfile
 import uuid
 
 from mcp import ClientSession, StdioServerParameters
@@ -26,7 +27,7 @@ from claw_codex_mcp.decisions_index import build_index
 ROOT = Path(__file__).resolve().parents[1]
 SLICE_DB = ROOT / "tests" / "fixtures" / "claw_slice.db"
 DECISIONS_ROOT = ROOT / "tests" / "fixtures" / "sample_decisions"
-DEFAULT_WORK_DIR = Path("/private/tmp/cam_codex_mcp_product_smoke")
+DEFAULT_WORK_DIR = Path(tempfile.gettempdir()) / "cam_grok_product_smoke"
 EXPECTED_TOOLS = {
     "cam_recall",
     "cam_provenance",

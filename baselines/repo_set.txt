@@ -9,9 +9,9 @@
 #
 # Selection criteria (mandatory, per build_to_do_checklist.md Phase 1 Step 1.4
 # and docs/_validation_gates.md Gate 1.4):
-#   1. Each repo must live under /Volumes/WS4TB/.
+#   1. Each repo must live under /path/to/example/repo
 #   2. Each repo must be marked trust_level = "trusted" in
-#      /Volumes/WS4TB/WS4TBr/CAM_Codx/.codex/config.toml.
+#      /path/to/example/repo
 #   3. The 5 repos must span at least 3 different stacks (Python, Next.js /
 #      TypeScript, other — e.g. MCP server, Go, etc.).
 #   4. None may be CAM_Codx itself or its CAM_CAM subrepo.
@@ -30,34 +30,34 @@
 # every candidate must be -d verified before being uncommented. Mixed-stack
 # guesses are given as hints, not facts.
 #
-#   /Volumes/WS4TB/Regulus                       # python / RAG backend
-#   /Volumes/WS4TB/claude_abx                    # antibiotic stewardship; mixed
-#   /Volumes/WS4TB/AEGIS                         # mixed; verify stack
-#   /Volumes/WS4TB/MORIAH                        # mixed; verify stack
-#   /Volumes/WS4TB/USSCAPE_AI                    # AI tooling; verify stack
-#   /Volumes/WS4TB/Q_fold                        # verify stack
-#   /Volumes/WS4TB/A2Apidgin                     # python; verify
-#   /Volumes/WS4TB/chemtherm                     # verify stack
-#   /Volumes/WS4TB/swarmy                        # verify stack
-#   /Volumes/WS4TB/CAM-Pulse                     # verify stack
-#   /Volumes/WS4TB/RNACAM                        # bio/ML; verify
-#   /Volumes/WS4TB/UROK                          # verify stack
-#   /Volumes/WS4TB/ace-forecaster                # forecasting; verify
-#   /Volumes/WS4TB/finESS                        # verify stack
-#   /Volumes/WS4TB/ClinAIForensics               # clinical AI; verify
-#   /Volumes/WS4TB/grokflow-cli                  # CLI tool; verify
-#   /Volumes/WS4TB/cbarch                        # verify stack
-#   /Volumes/WS4TB/TQ_gem                        # verify stack
-#   /Volumes/WS4TB/eWhereTF                      # verify stack
-#   /Volumes/WS4TB/aeWTF/eWhereTF                # verify stack
-#   /Volumes/WS4TB/probio/Probiotic_Web_App/probio_swe/nextjs_space   # Next.js
-#   /Volumes/WS4TB/feb26/xplur                   # verify stack
-#   /Volumes/WS4TB/whsgweb                       # web; verify
-#   /Volumes/WS4TB/whsgweb/WhiskeySages          # web; verify
-#   /Volumes/WS4TB/myrepoweb/repo-web            # web; verify
-#   /Volumes/WS4TB/repoWeb/github_portfolio_showcase   # web; verify
-#   /Volumes/WS4TB/CP_FPE/repofractL             # verify stack
-#   /Volumes/WS4TB/repominer/Repository_Metadata_Extraction/repominer  # python
+#   /path/to/example/repo                       # python / RAG backend
+#   /path/to/example/repo                    # antibiotic stewardship; mixed
+#   /path/to/example/repo                         # mixed; verify stack
+#   /path/to/example/repo                        # mixed; verify stack
+#   /path/to/example/repo                    # AI tooling; verify stack
+#   /path/to/example/repo                        # verify stack
+#   /path/to/example/repo                     # python; verify
+#   /path/to/example/repo                     # verify stack
+#   /path/to/example/repo                        # verify stack
+#   /path/to/example/repo                     # verify stack
+#   /path/to/example/repo                        # bio/ML; verify
+#   /path/to/example/repo                          # verify stack
+#   /path/to/example/repo                # forecasting; verify
+#   /path/to/example/repo                        # verify stack
+#   /path/to/example/repo               # clinical AI; verify
+#   /path/to/example/repo                  # CLI tool; verify
+#   /path/to/example/repo                        # verify stack
+#   /path/to/example/repo                        # verify stack
+#   /path/to/example/repo                      # verify stack
+#   /path/to/example/repo                # verify stack
+#   /path/to/example/repo   # Next.js
+#   /path/to/example/repo                   # verify stack
+#   /path/to/example/repo                       # web; verify
+#   /path/to/example/repo          # web; verify
+#   /path/to/example/repo            # web; verify
+#   /path/to/example/repo   # web; verify
+#   /path/to/example/repo             # verify stack
+#   /path/to/example/repo  # python
 #
 # REASON FOR LEAVING THE 5 ACTIVE SLOTS UNRESOLVED:
 #   The Coder agent that generated this file could not -d verify candidate
