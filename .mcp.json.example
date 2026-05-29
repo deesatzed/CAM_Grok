@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "cam_cam": {
+      "command": "python",
+      "args": ["-m", "claw_codex_mcp", "--transport", "stdio"],
+      "env": {
+        "PYTHONPATH": "<ABSOLUTE_PATH_TO_YOUR_CLONE>/src",
+        "CAM_CODEX_MCP_DB_PATH": "<OPTIONAL_PATH_TO_YOUR_claw.db>",
+        "CAM_CODEX_MCP_DECISIONS_INDEX": "~/.cam_codex_mcp/codex_decisions_index.db"
+      }
+    }
+  }
+}

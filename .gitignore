@@ -1,0 +1,105 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
+.env.*.local
+
+# Testing & coverage
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+.tox/
+.nox/
+htmlcov/
+coverage.xml
+*.cover
+nosetests.xml
+.hypothesis/
+
+# Type checking
+.mypy_cache/
+.pyright/
+.pytype/
+.ruff_cache/
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Project-local working artifacts ---
+# Baselines collected during Phase 1 — these contain real session transcripts
+# and per-machine measurements; they are reproduced per environment, not shared.
+# We exclude the *contents* of baselines/ rather than the directory itself,
+# so the schema template + repo selection file can be re-included with negative patterns.
+baselines/*
+# Re-include the committed schema/selection files:
+!baselines/manifest.json.template
+!baselines/repo_set.txt
+!baselines/manifest.json
+# Re-include the RSS baseline measurements — authoritative for lightness claim:
+!baselines/legacy_mcp_rss.txt
+!baselines/new_mcp_rss.txt
+# Re-include failure corpus — 20 real failures from git history, required for Phase 1.5 / 9.5:
+!baselines/failures/
+!baselines/failures/**
+
+# Coverage-gap notes and decision log are project-local; commit only when stabilized.
+docs/_coverage_gaps.md
+docs/_decision_log.md
+docs/_design_approval.md
+
+# Local SQLite databases — never committed.
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Test fixtures are real but small — tracked as binary artifacts.
+!tests/fixtures/claw_slice.db
+
+# Local logs
+*.log
+logs/
