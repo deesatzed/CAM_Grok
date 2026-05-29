@@ -5,7 +5,6 @@ from __future__ import annotations
 import sqlite3
 from pathlib import Path
 
-import pytest
 
 from claw_codex_mcp.decisions_index import build_index, search_index
 

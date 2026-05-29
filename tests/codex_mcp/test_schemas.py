@@ -7,10 +7,7 @@ import pytest
 from pydantic import ValidationError
 
 from claw_codex_mcp.schemas import (
-    CamRecallInput, CamRecallOutput, MethodologyHit,
-    CamProvenanceInput, CamProvenanceOutput, MethodologyLink,
-    CamDecisionsSearchInput, CamDecisionsSearchOutput, DecisionHit,
-    CamRecordOutcomeInput, CamRecordOutcomeOutput,
+    CamRecallInput, CamRecallOutput, CamProvenanceInput, CamProvenanceOutput, CamDecisionsSearchInput, CamRecordOutcomeInput,
 )
 
 

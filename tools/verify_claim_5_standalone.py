@@ -136,7 +136,7 @@ async def _verify() -> None:
                 prov_status = prov_result.get("corpus_status")
                 if prov_found:
                     _fail(
-                        f"cam_provenance returned found=true for a fabricated id in standalone mode"
+                        "cam_provenance returned found=true for a fabricated id in standalone mode"
                     )
                 if prov_status != "absent":
                     _fail(

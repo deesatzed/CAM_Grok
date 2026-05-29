@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "claw-codex-mcp"
 version = "0.1.0"
-description = "Thin librarian MCP server bridging OpenAI Codex CLI and the CAM_CAM mined-methodology corpus"
+description = "Four-tool CAM librarian MCP server for Grok. Clean stdio server with honest standalone mode and optional connected corpus support."
 requires-python = ">=3.12"
 license = {text = "MIT"}
 authors = [{name = "Dee Satz", email = "o2satz@gmail.com"}]

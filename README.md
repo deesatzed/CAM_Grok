@@ -1,6 +1,14 @@
-# Grok-CAM Methodology
+# CAM_Grok
 
-*A thin librarian bridge between Grok Build and the CAM_CAM research engine.*
+**Four-tool CAM librarian MCP server for Grok**
+
+A thin, standalone, stdio-based MCP server that exposes exactly four tools (`cam_recall`, `cam_provenance`, `cam_decisions_search`, `cam_record_outcome`) to Grok. It provides a clean, auditable bridge to pre-mined methodology corpora (optional) while enforcing strict provenance and outcome recording.
+
+**Status:** Clean root for https://github.com/deesatzed/CAM_Grok.git — ready for first publish.
+
+The server runs in two modes:
+- **Standalone** (default): Fully functional for `cam_decisions_search` + `cam_record_outcome`. `cam_recall` and `cam_provenance` honestly return `corpus_status: "absent"`.
+- **Connected**: Point `CAM_CODEX_MCP_DB_PATH` at a real CAM_CAM `claw.db` for full methodology recall with provenance.
 
 **Status: Grok is now the primary controller surface for this checkout through repo-local `AGENTS.md` and `.grok/config.toml`. The four-tool MCP implementation remains runnable on branch `feature/initial-impl`; `claw_codex_mcp` and `cam-codex-mcp` remain compatibility names until a separate rename is planned and tested. Tracking documents: PRD.md, build_specs.md, build_to_do_checklist.md, docs/plans/grok-controller-migration.md, meta/HANDOFF_LATEST.md.**
 
